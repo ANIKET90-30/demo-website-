@@ -1,0 +1,6 @@
+{
+  "name": "FitCore Studio — Azamgarh",
+  "description": "Strength, functional conditioning, and personal training studio at Bhwarnath Road, Kartalpur, Azamgarh. Book sessions, check batch timings, subscribe to plans, and reserve via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
